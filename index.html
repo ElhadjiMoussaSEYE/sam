@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infrastructures de Sam Notaire</title>
+<link rel="stylesheet" href="lib/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside>
+  <header>
+    <h1>Infrastructures de Sam Notaire</h1>
+    <input id="q" type="search" placeholder="Rechercher un lieu" aria-label="Rechercher un lieu">
+    <div id="f"></div>
+  </header>
+  <div id="l"></div>
+</aside>
+<main id="map"></main>
+<dialog id="z" onclick="this.close()"><img alt=""></dialog>
+<script src="lib/leaflet/leaflet.js"></script>
+<script src="data/points.js"></script>
+<script src="data/quartiers.js"></script>
+<script src="data/limite.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
